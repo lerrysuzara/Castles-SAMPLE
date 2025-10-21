@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">PosDemo</string>
+    <string name="number_template">1</string>
+    <string name="price_template">1$</string>
+    <string name="text_template">text</string>
+    <string name="total_amount_template">Total: 1$</string>
+
+    <string name="total">Total:</string>
+    <string name="currency">USD </string>
+    <string name="comm_setting">Comm setting</string>
+    <string name="other_transaction">Other Transaction</string>
+    <string name="back_to_homepage">Back to Home Page</string>
+    <string name="port">Port:</string>
+    <string name="ip">IP:</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="txnAmt">TxnAmt:</string>
+    <string name="txnAmtTip">AmtTip:</string>
+    <string name="txnStan">Stan:</string>
+    <string name="txnAmtTrans">AmtTrans:</string>
+    <string name="txnAmtPreAuth">AmtPreAuth:</string>
+    <string name="txnAmtAuthComplete">AmtAuthComplete:</string>
+    <string name="txnRrn">RRN:</string>
+    <string name="txnApprovalCode">ApprovalCode:</string>
+    <string name="txnBarcodeData">BarcodeData:</string>
+    <string name="txnBarcodeImgOffset">BarcodeImgOffset:</string>
+    <string name="txnTimeout">Timeout:</string>
+    <string name="txnEmvTagValues">TxnEmvTag:</string>
+    <string name="type">Type:</string>
+    <string name="amount">Amount:</string>
+    <string name="tipamount">tipAmount:</string>
+    <string name="authcode">AuthCode:</string>
+    <string name="paytype">payType:</string>
+    <string name="txnCheckcardFlag">CheckcardFlag:</string>
+    <string name="txnCheckCtlsFlag">CheckCtlsFlag:</string>
+    <string name="txnCheckChipFlag">CheckChipFlag:</string>
+    <string name="txnCheckMsrFlag">CheckMsrFlag:</string>
+    <string name="txnCheckBarcodeFlag">CheckBarcodeFlag:</string>
+    <string name="txnImgFile">ImgFile:</string>
+    <string name="txnSoundFlag">SoundFlag:</string>
+    <string name="txnSoundFile">SoundFile:</string>
+    <string name="txnClearDispFlag">ClearDispFlag:</string>
+    <string name="msg1">Msg1:</string>
+    <string name="msg2">Msg2:</string>
+    <string name="msg3">Msg3:</string>
+    <string name="msg4">Msg4:</string>
+    <string name="msg5">Msg5:</string>
+    <string name="msg6">Msg6:</string>
+    <string name="msg7">Msg7:</string>
+    <string name="msg8">Msg8:</string>
+
+
+</resources>
